@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+output/
+model_cabai.pth
+*.pth
+dataset/valid
+dataset/test
+dataset/train
+
